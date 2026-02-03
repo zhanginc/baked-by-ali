@@ -1,15 +1,16 @@
 ---
-import astroLogo from '../assets/astro.svg';
 import background from '../assets/background.svg';
+import "../styles/global.css";
 ---
 
 <div id="container">
 	<img id="background" src={background.src} alt="" fetchpriority="high" />
+	<h1 class="text-3xl font-rethink underline">
+		Hello world!
+	</h1>
+	  
 	<main>
 		<section id="hero">
-			<a href="https://astro.build"
-				><img src={astroLogo.src} width="115" height="48" alt="Astro Homepage" /></a
-			>
 			<h1>
 				To get started, open the <code><pre>src/pages</pre></code> directory in your project.
 			</h1>
@@ -72,9 +73,12 @@ import background from '../assets/background.svg';
 	}
 
 	h1 {
-		font-size: 22px;
-		margin-top: 0.25em;
+		font-family: 'YoungSerif', sans-serif;
+
+	  	font-size: 22px;
+	  	margin-top: 0.25em;
 	}
+
 
 	#links {
 		display: flex;
@@ -128,6 +132,7 @@ import background from '../assets/background.svg';
 	h2 {
 		margin: 0 0 1em;
 		font-weight: normal;
+		font-family: 'YoungSerif', sans-serif;
 		color: #111827;
 		font-size: 20px;
 	}

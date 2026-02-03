@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@theme {
+    --font-rethink: "Rethink Sans", sans-serif;
+    --font-young: "Young Serif", serif;
+}
