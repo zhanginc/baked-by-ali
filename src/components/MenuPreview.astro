@@ -1,0 +1,78 @@
+---
+import Container from './Container.astro';
+
+interface CategoryCard {
+  label: string;
+  href: string;
+  imageSrc: string;
+  imageAlt: string;
+}
+
+interface Props {
+  title?: string;
+  subtitle?: string;
+  categories?: CategoryCard[];
+}
+
+const {
+  title = "fresh from the oven",
+  subtitle = 'small-batch cookies, cupcakes, and custom cakes made to order.',
+  categories = [
+    {
+      label: 'cookies',
+      href: '/menu/cookies',
+      imageSrc: '/assets/menu/cookies.jpg',
+      imageAlt: 'Baked by Ali cookies',
+    },
+    {
+      label: 'cupcakes',
+      href: '/menu/cupcakes',
+      imageSrc: '/assets/menu/cupcake.jpg',
+      imageAlt: 'Baked by Ali cupcakes',
+    },
+    {
+      label: 'custom menu',
+      href: '/menu/custom',
+      imageSrc: '/assets/menu/custom.jpg',
+      imageAlt: 'Baked by Ali custom cake',
+    },
+  ],
+} = Astro.props;
+---
+
+<section class="w-full bg-[#f7d6de] py-20 md:py-24">
+  <Container class="flex flex-col items-center">
+    
+    <!-- Centered Header -->
+    <div class="text-center space-y-2 mb-12 md:mb-14">
+      <h2 class="font-serif text-4xl md:text-5xl tracking-tight text-espresso">
+        {title}
+      </h2>
+      <p class="text-espresso/85 text-sm md:text-base font-normal tracking-wide">
+        {subtitle}
+      </p>
+    </div>
+
+    <!-- 3-Column Category Grid -->
+    <div class="w-full grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-12">
+      {categories.map((category) => (
+        <a 
+          href={category.href} 
+          class="group flex flex-col items-center text-center focus:outline-none"
+        >
+          <div class="w-full aspect-square rounded-3xl overflow-hidden bg-black/5 shadow-sm">
+            <img
+              src={category.imageSrc}
+              alt={category.imageAlt}
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+          </div>
+          <span class="mt-5 font-serif text-2xl md:text-3xl tracking-tight text-espresso group-hover:opacity-75 transition-opacity">
+            {category.label}
+          </span>
+        </a>
+      ))}
+    </div>
+
+  </Container>
+</section>

@@ -1,0 +1,30 @@
+[
+    {
+      "id": 1,
+      "name": "CHOCOLATE TOFFEE",
+      "description": "brown butter base, belgian chocolate, chopped skor, topped with flakey salt.",
+      "price": "$5",
+      "image": "/assets/cookies/baked-by-ali-classic.png"
+    },
+    {
+      "id": 2,
+      "name": "S'MORES",
+      "description": "brown butter base, belgian chocolate, toasted marshmallow center, with a graham cracker base.",
+      "price": "$5",
+      "image": "/assets/cookies/smores.png"
+    },
+    {
+      "id": 3,
+      "name": "WHITE CHOCOLATE BISCOFF",
+      "description": "brown butter base, belgian white chocolate, biscoff biscuits.",
+      "price": "$5",
+      "image": "/assets/cookies/biscoff.png"
+    },
+    {
+      "id": 4,
+      "name": "MALTED MILK CHOCOLATE HONEYCOMB",
+      "description": "brown butter malt base, belgian milk chocolate, honeycomb toffee pieces. ",
+      "price": "$5",
+      "image": "/assets/cookies/biscoff.png"
+    }
+  ]

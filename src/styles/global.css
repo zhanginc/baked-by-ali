@@ -1,10 +1,29 @@
 @import "tailwindcss";
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-
 @theme {
-    --font-rethink: "Rethink Sans", sans-serif;
-    --font-young: "Young Serif", serif;
+  --color-cream: #F5F3D6;
+  --color-pink: #f7d6de;
+  --color-espresso: #3d2c1e;
+  --color-rose-btn: #D84179;
+  
+  --font-serif: 'Young Serif', serif;
+  --font-sans: 'Rethink Sans', sans-serif;
+}
+
+@layer base {
+    @font-face {
+      font-family: "Rethink Sans";
+      src: url("/fonts/RethinkSans.ttf") format("truetype");
+      font-weight: 100 500;
+      font-style: normal;
+      font-display: swap;
+    }
+}
+
+@font-face {
+    font-family: "Young Serif";
+    src: url("/fonts/YoungSerif.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
 }

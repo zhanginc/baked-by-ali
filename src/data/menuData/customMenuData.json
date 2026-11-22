@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "CUPCAKES",
+    "description": "pick your cake, filling, icing and design",
+    "price": "Varies",
+    "image": "/assets/custom_orders/cupcakes.jpg",
+    "fullBleed": true
+  },
+  {
+    "id": 2,
+    "name": "COOKIES",
+    "description": "pick your base and design",
+    "price": "Varies",
+    "image": "/assets/custom_orders/cookies.jpg",
+    "fullBleed": true
+  },
+  {
+    "id": 3,
+    "name": "CUSTOM CAKES AND MORE",
+    "description": "send me your inspo and we can make it happen!",
+    "price": "Varies",
+    "image": "/assets/menu/custom.jpg",
+    "fullBleed": true
+  }
+]

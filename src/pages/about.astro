@@ -1,0 +1,47 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navigation from '../components/Navigation.astro';
+import Container from '../components/Container.astro';
+import Footer from '../components/Footer.astro';
+import aboutData from '../data/aboutData.json';
+---
+
+<Layout title={`${aboutData.title} | Baked by Ali`}>
+  <Navigation />
+
+  <main class="min-h-screen bg-[#f7d6de] py-8">
+    <Container>
+      <h1 class="font-serif text-3xl text-espresso mb-10">{aboutData.title}</h1>
+
+      {/* Letter-style intro with Image */}
+      <section class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mb-16">
+        <div>
+          <h2 class="font-serif text-3xl md:text-4xl text-espresso mb-4">{aboutData.heading}</h2>
+          <p class="text-espresso text-lg font-medium mb-6">{aboutData.story}</p>
+
+          <div class="space-y-4 text-espresso/80 text-base leading-relaxed">
+            {aboutData.paragraphs.map((p) => <p>{p}</p>)}
+          </div>
+
+          <div class="flex flex-wrap gap-4 mt-8">
+            <a
+              href="/menu/cookies"
+              class="bg-rose-btn text-white px-6 py-3 rounded-full text-sm font-medium shadow-sm hover:opacity-90 transition-opacity"
+            >
+              See the menu
+            </a>
+          </div>
+        </div>
+
+        <div class="w-full flex justify-center">
+          <img
+            src="/assets/ali-baking.jpeg" 
+            alt="Ali baking in the kitchen"
+            class="w-full max-w-md lg:max-w-full h-auto object-cover rounded-2xl shadow-md"
+          />
+        </div>
+      </section>
+    </Container>
+  </main>
+  <Footer />
+</Layout>

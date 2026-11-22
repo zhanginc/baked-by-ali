@@ -1,0 +1,19 @@
+{
+    "cookies": {
+      "heading": "box sizes",
+      "tiers": [
+        { "title": "4-pack · $18", "subtitle": "assorted flavours" },
+        { "title": "6-pack · $27", "subtitle": "single flavour" },
+        { "title": "12-pack · $53", "subtitle": "single flavour" },
+        { "title": "large orders · $4.50/ea", "subtitle": "indiv. wrapped · min. 12/flavour" }
+      ]
+    },
+    "cupcakes": {
+      "heading": "box sizes",
+      "tiers": [
+        { "title": "6-pack · $24", "subtitle": "single flavour" },
+        { "title": "12-pack · $45", "subtitle": "assorted or single flavour" },
+        { "title": "mini 12-pack · $23", "subtitle": "assorted or single flavour" }
+      ]
+    }
+  }

@@ -1,3 +1,8 @@
+---
+import "../styles/global.css";
+import { ClientRouter } from "astro:transitions";
+---
+
 <!doctype html>
 <html lang="en">
 	<head>
@@ -7,6 +12,22 @@
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
 		<title>Baked by Ali</title>
+		<ClientRouter />
+
+		<link
+			rel="preload"
+			href="/fonts/RethinkSans.ttf"
+			as="font"
+			type="font/ttf"
+			crossorigin
+			/>
+		<link
+		rel="preload"
+		href="/fonts/YoungSerif.ttf"
+		as="font"
+		type="font/ttf"
+		crossorigin
+		/>
 	</head>
 	<body>
 		<slot />
@@ -18,6 +39,7 @@
 	body {
 		margin: 0;
 		width: 100%;
-		height: 100%;
+		min-height: 100%;
+		background-color: #FFFDF5;
 	}
 </style>
