@@ -108,7 +108,7 @@ export default function ReviewCarousel() {
   const thumbLeft = (scrollProgress / 100) * (100 - thumbWidth);
 
   return (
-    <section className="w-full py-16 px-6">
+    <section className="w-full py-16 px-6 bg-cream">
       <div className="max-w-6xl mx-auto space-y-8">
         
         {/* Centered Section Header */}
