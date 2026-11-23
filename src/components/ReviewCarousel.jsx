@@ -136,7 +136,7 @@ export default function ReviewCarousel() {
                   key={rev.id}
                   className="pl-6 flex-[0_0_100%] md:flex-[0_0_33.333333%] min-w-0"
                 >
-                  <div className="bg-cream rounded-[1.5rem] p-8 shadow-sm flex flex-col justify-between min-h-[340px] h-full">
+                  <div className="bg-white rounded-[1.5rem] p-8 shadow-sm flex flex-col justify-between min-h-[340px] h-full">
                     <div>
                       {/* Top Row: Name & Stars */}
                       <div className="flex items-center gap-4 mb-6">

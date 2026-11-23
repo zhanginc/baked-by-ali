@@ -1,8 +1,15 @@
 ---
 import Container from './Container.astro';
+
+interface Props {
+  variant?: 'pink' | 'cream';
+}
+
+const { variant = 'pink' } = Astro.props;
+const bgClass = variant === 'cream' ? 'bg-cream' : 'bg-pink';
 ---
 
-<footer class="bg-pink py-10 px-6 text-stone-900">
+<footer class={`${bgClass} py-10 px-6 text-stone-900`}>
   <Container>
     <div class="flex flex-col sm:flex-row justify-between items-start gap-8">
       
