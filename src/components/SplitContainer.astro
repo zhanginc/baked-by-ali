@@ -33,7 +33,9 @@ const {
 
 const bgClass = variant === 'yellow' ? 'bg-cream' : 'bg-pink';
 const layoutDirection = reverse ? 'md:flex-row-reverse' : 'md:flex-row';
-const heightClass = fullHeight ? 'min-h-[calc(100vh-6rem)]' : 'py-20 md:py-24';
+const heightClass = fullHeight
+  ? 'pt-10 pb-14 md:py-16 min-h-[calc(100svh-4rem)] md:min-h-[calc(100svh-6rem)]'
+  : 'py-20 md:py-24';
 ---
 
 <section class={`w-full ${bgClass} ${heightClass} flex items-center`}>

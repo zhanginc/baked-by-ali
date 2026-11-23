@@ -40,25 +40,21 @@ const categories = [
       <h1 class="font-serif text-3xl text-espresso mb-10">Menu.</h1>
 
       {/* Category pills */}
-      <nav class="flex flex-wrap justify-end items-center gap-2 sm:gap-4 mb-12" aria-label="Menu categories">
-        {categories.map(({ slug, label, mobileLabel }) => (
+      <nav
+        class="grid grid-cols-2 sm:flex sm:justify-end sm:items-center gap-2.5 sm:gap-4 mb-8 sm:mb-12"
+        aria-label="Menu categories"
+      >
+        {categories.map(({ slug, label }) => (
           <a
             href={`/menu/${slug}`}
             aria-current={currentCategory === slug ? 'page' : undefined}
-            class={`flex-1 sm:flex-initial sm:w-44 text-center py-3 rounded-2xl text-sm font-medium tracking-wide transition-all ${
+            class={`sm:w-44 text-center py-2.5 sm:py-3 rounded-2xl text-sm font-medium tracking-wide transition-all ${
               currentCategory === slug
-                ? 'bg-[#DE7A9E] text-white shadow-sm'
+                ? 'bg-rose-btn text-white shadow-sm'
                 : 'bg-transparent text-stone-800 border border-[#DE7A9E] hover:bg-[#FDF2F5]'
             }`}
           >
-            {mobileLabel ? (
-              <>
-                <span class="sm:hidden">{mobileLabel}</span>
-                <span class="hidden sm:inline">{label}</span>
-              </>
-            ) : (
-              label
-            )}
+            {label}
           </a>
         ))}
       </nav>
