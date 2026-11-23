@@ -2,7 +2,7 @@
   {
     "id": 1,
     "name": "CUPCAKES",
-    "description": "pick your cake, filling, icing and design",
+    "description": "pick your cake, filling, icing and design.",
     "price": "Varies",
     "image": "/assets/custom_orders/cupcakes.jpg",
     "fullBleed": true
@@ -10,7 +10,7 @@
   {
     "id": 2,
     "name": "COOKIES",
-    "description": "pick your base and design",
+    "description": "pick your base and design.",
     "price": "Varies",
     "image": "/assets/custom_orders/cookies.jpg",
     "fullBleed": true

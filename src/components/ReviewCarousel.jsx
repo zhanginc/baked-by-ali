@@ -113,8 +113,8 @@ export default function ReviewCarousel() {
         
         {/* Centered Section Header */}
         <div className="text-center">
-          <h2 className="font-serif text-3xl md:text-4xl text-espresso">
-            customer reviews
+          <h2 className="font-serif text-4xl md:text-5xl text-espresso">
+            customer reviews.
           </h2>
         </div>
 

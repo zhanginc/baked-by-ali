@@ -1,0 +1,56 @@
+---
+export interface MenuItem {
+  id?: number;
+  name: string;
+  description: string;
+  price: string;
+  image: string;
+  fullBleed?: boolean;
+  scale?: number;
+}
+
+interface Props {
+  item: MenuItem;
+}
+
+const { item } = Astro.props;
+---
+
+<a
+  href="https://form.jotform.com/230837413324249"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="flex h-full hover:scale-[1.02] transition-transform duration-200"
+>
+  <div class="w-full h-full bg-[#fbf9ec] rounded-3xl p-6 flex flex-col shadow-sm">
+    {/* Inner white box: removes padding when fullBleed is true */}
+    <div
+      class={`w-full h-64 shrink-0 bg-white rounded-2xl flex items-center justify-center mb-4 overflow-hidden ${
+        item.fullBleed ? '' : 'p-4'
+      }`}
+    >
+      <img
+        src={item.image}
+        alt={item.name}
+        style={!item.fullBleed && item.scale ? `transform: scale(${item.scale})` : undefined}
+        class={item.fullBleed ? 'w-full h-full object-cover' : 'w-52 h-52 object-contain'}
+      />
+    </div>
+
+    {/* Text details at the bottom */}
+    <div class="flex flex-col flex-1">
+      <div class="flex justify-between items-baseline gap-3 mb-2">
+        <h2 class="text-sm md:text-base font-rethink font-bold tracking-tight text-stone-900">
+          {item.name}
+        </h2>
+        <span class="text-sm md:text-base font-rethink text-stone-900 shrink-0">
+          {item.price}
+        </span>
+      </div>
+
+      <p class="text-xs text-stone-600 leading-relaxed tracking-wide">
+        {item.description}
+      </p>
+    </div>
+  </div>
+</a>
