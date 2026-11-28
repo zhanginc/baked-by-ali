@@ -2,7 +2,6 @@
     {
       "id": 1,
       "name": "Hailey",
-      "item": "Sourdough Focaccia",
       "review": "Nothing beats Baked By Ali!! Not only does Ali make the most flavourful, fresh cookies with quality ingredients, she also creates a lovely experience. Her kind, compassionate, and driven energy is felt, and reflects in her baking. I cant think of anyone else as hard working as this baker! Victoria is blessed to have this gem around!!",
       "rating": 5,
       "avatar": "/assets/astro.svg"
@@ -10,7 +9,6 @@
     {
       "id": 2,
       "name": "Wesley",
-      "item": "Cookies",
       "review": "I was able to grab 3 cookies from Ali at her first pop up! Cookies were 10/10. I even saved one to eat later on in the week, 3 days later it was still tasting fresh! Run! Don’t walk to order from her.",
       "rating": 5,
       "avatar": "/assets/astro.svg"
@@ -18,17 +16,13 @@
     {
       "id": 3,
       "name": "J.",
-      "item": "Lemon Tart",
       "review": "Honestly the cupcakes I got were the perfect pick me up when I’m feeling down. My dog passed away recently and Ali was so kind and considerate, her cookies and cupcakes make me feel at home and are to die for. If you’re tin a bad mood or struggling in general, try anything Baked By Ali before anything else.",
-      "rating": 5,
-      "avatar": "/assets/astro.svg"
+      "rating": 5
     },
     {
       "id": 4,
       "name": "Amanda",
-      "item": "Almond Croissant",
       "review": "I got these cookies today at her pop up sale and they were soooo good and she was so nice!.",
-      "rating": 5,
-      "avatar": "/assets/astro.svg"
+      "rating": 5
     }
   ]

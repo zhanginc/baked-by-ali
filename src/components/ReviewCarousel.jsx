@@ -154,7 +154,6 @@ export default function ReviewCarousel() {
 
                       {/* Review Content */}
                       <div className="space-y-3">
-                        <h4 className="font-serif text-rose-btn text-xl">{rev.item}</h4>
                         <p className="text-stone-600 text-sm md:text-base leading-relaxed">
                           {rev.review}
                         </p>

@@ -26,9 +26,9 @@ const pricing = boxPricingData[currentCategory as keyof typeof boxPricingData];
 const { menuItems } = Astro.props;
 
 const categories = [
+{ slug: 'seasonal', label: 'seasonal' },
   { slug: 'cookies', label: 'cookies' },
   { slug: 'cupcakes', label: 'cupcakes' },
-  { slug: 'seasonal', label: 'seasonal' },
   { slug: 'custom', label: 'custom order', mobileLabel: 'custom' },
 ];
 ---
