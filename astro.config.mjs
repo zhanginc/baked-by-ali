@@ -11,7 +11,7 @@ export default defineConfig({
   },
   prefetch: {
     prefetchAll: true,
-    defaultStrategy: 'load' // Options: 'hover', 'tap', 'viewport', 'load'
+    defaultStrategy: 'load' 
   },
 
   integrations: [react()]
