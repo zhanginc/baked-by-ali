@@ -1,10 +1,12 @@
 ---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
 import Container from './Container.astro';
 
 interface CategoryCard {
   label: string;
   href: string;
-  imageSrc: string;
+  imageSrc: ImageMetadata | string;
   imageAlt: string;
 }
 
@@ -18,7 +20,7 @@ const {
   title = "fresh from the oven.",
   subtitle = 'small-batch cookies, cupcakes, and custom baked goods made to order in vancouver, bc.',
   categories = [
-  {
+    {
       label: 'seasonal',
       href: '/menu/seasonal',
       imageSrc: '/src/assets/seasonal/seasonal-box.png',
@@ -35,9 +37,25 @@ const {
       href: '/menu/cupcakes',
       imageSrc: '/src/assets/menu/cupcake.jpg',
       imageAlt: 'Baked by Ali cupcakes',
-    }
+    },
   ],
 } = Astro.props;
+
+const images = import.meta.glob<{ default: ImageMetadata }>(
+  '/src/assets/**/*.{jpeg,jpg,png,webp,avif,JPEG,JPG,PNG,WEBP,AVIF}',
+  { eager: true }
+);
+
+function resolveImage(src: ImageMetadata | string): ImageMetadata {
+  if (typeof src !== 'string') return src;
+  const asset = images[src]?.default;
+  if (!asset) {
+    throw new Error(
+      `[CategoryGrid] Image not found: "${src}". Ensure it starts with "/src/assets/..."`
+    );
+  }
+  return asset;
+}
 ---
 
 <section class="w-full bg-pink py-18 md:py-22">
@@ -58,9 +76,12 @@ const {
           class="group flex flex-col items-center text-center focus:outline-none"
         >
           <div class="w-full aspect-square rounded-3xl overflow-hidden bg-black/5 shadow-sm">
-            <img
-              src={category.imageSrc}
+            <Image
+              src={resolveImage(category.imageSrc)}
               alt={category.imageAlt}
+              widths={[380, 760]}
+              sizes="(max-width: 768px) 90vw, 33vw"
+              quality={80}
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
             />
           </div>
