@@ -1,9 +1,11 @@
 ---
+import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import Navigation from '../components/Navigation.astro';
 import Container from '../components/Container.astro';
 import Footer from '../components/Footer.astro';
 import aboutData from '../data/aboutData.json';
+import aliBakingImg from '../assets/ali-baking.jpeg';
 ---
 
 <Layout title={`${aboutData.title} | Baked by Ali`}>
@@ -33,9 +35,14 @@ import aboutData from '../data/aboutData.json';
         </div>
 
         <div class="w-full flex justify-center">
-          <img
-            src="/src/assets/ali-baking.jpeg" 
+          <Image
+            src={aliBakingImg}
             alt="Ali baking in the kitchen"
+            widths={[448, 640, 1024]}
+            sizes="(max-width: 1024px) 90vw, 50vw"
+            quality={80}
+            loading="eager"
+            fetchpriority="high"
             class="w-full max-w-md lg:max-w-full h-auto object-cover rounded-2xl shadow-md"
           />
         </div>
