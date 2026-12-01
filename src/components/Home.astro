@@ -9,28 +9,26 @@ import howToOrderData from '../data/howToOrderData.json';
 const { hero } = homeData;
 ---
 
-<div id="container" class="w-full min-h-screen relative overflow-hidden bg-[#f7d6de]">
+<div id="container" class="w-full min-h-screen relative overflow-hidden bg-cream">
   <Navigation />
 
-  <!-- Top Hero (Pink, Text Left / Image Right) -->
   <SplitContainer
     variant="pink"
     fullHeight={true}
     title={hero.title}
     subtitle={hero.subtitle}
 	subtitleClass="text-2xl md:text-3xl tracking-wide"
-    ctaText="explore the menu"
+    ctaText="pre-order holiday boxes 🎄"
     ctaHref="/menu/seasonal"
-    imageSrc="/assets/headshots/kitchen.png"
+    imageSrc="/assets/seasonal/santa-ali.png"
   />
 
-  <!-- How to Order (Yellow, Image Left / Text Right) -->
   <SplitContainer
     variant="yellow"
     reverse={true}
     title={howToOrderData.title}
     subtitle={howToOrderData.description}
-    ctaText="indulge your craving"
+    ctaText="indulge your holiday craving 🎅"
     ctaHref="/menu/seasonal"
     imageSrc="/assets/headshots/pop-up.png"
     caption={howToOrderData.caption}

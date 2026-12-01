@@ -7,43 +7,50 @@ export interface PricingTier {
 interface Props {
   heading?: string;
   tiers: PricingTier[];
+  notice?: string;
 }
 
 const {
   heading = 'Box Sizes',
   tiers = [],
+  notice = 'regular orders are on pause. check out the seasonal menu! 🎄',
 } = Astro.props;
 ---
 
 {tiers.length > 0 && (
-  <div class="w-full bg-cream rounded-2xl px-6 py-5 md:px-10 md:py-6 mb-8 md:mb-10 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-6 lg:gap-8">
-    
-    <!-- Left Serif Heading -->
-    <h2 class="font-serif text-xl md:text-2xl tracking-tight text-espresso shrink-0">
-      {heading}
-    </h2>
+  <div class="w-full bg-cream rounded-2xl px-6 py-5 md:px-10 md:py-6 mb-8 md:mb-10 shadow-sm flex flex-col gap-4">
+    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 lg:gap-8">
+      <h2 class="font-serif text-xl md:text-2xl tracking-tight text-espresso shrink-0">
+        {heading}
+      </h2>
 
-    <!-- Modular Pricing Items -->
-    <div class="flex flex-col sm:flex-row sm:items-center divide-y sm:divide-y-0 sm:divide-x divide-espresso/15">
-      {tiers.map((tier, index) => (
-        <div
-          class={`flex flex-col justify-center ${
-            index === 0
-              ? 'pb-3 sm:pb-0 sm:pr-5 xl:pr-7'
-              : index === tiers.length - 1
-              ? 'pt-3 sm:pt-0 sm:pl-5 xl:pl-7'
-              : 'py-3 sm:py-0 sm:px-5 xl:px-7'
-          }`}
-        >
-          <p class="text-espresso font-bold text-base xl:text-lg tracking-tight whitespace-nowrap">
-            {tier.title}
-          </p>
-          <p class="text-espresso/75 text-xs xl:text-sm mt-0.5 whitespace-nowrap">
-            {tier.subtitle}
-          </p>
-        </div>
-      ))}
+      <div class="flex flex-col sm:flex-row sm:items-center divide-y sm:divide-y-0 sm:divide-x divide-espresso/15">
+        {tiers.map((tier, index) => (
+          <div
+            class={`flex flex-col justify-center ${
+              index === 0
+                ? 'pb-3 sm:pb-0 sm:pr-5 xl:pr-7'
+                : index === tiers.length - 1
+                ? 'pt-3 sm:pt-0 sm:pl-5 xl:pl-7'
+                : 'py-3 sm:py-0 sm:px-5 xl:px-7'
+            }`}
+          >
+            <p class="text-espresso font-bold text-base xl:text-lg tracking-tight whitespace-nowrap">
+              {tier.title}
+            </p>
+            <p class="text-espresso/75 text-xs xl:text-sm mt-0.5 whitespace-nowrap">
+              {tier.subtitle}
+            </p>
+          </div>
+        ))}
+      </div>
     </div>
+
+    {notice && (
+      <p class="text-espresso text-xs sm:text-sm pt-3 border-t border-espresso/15">
+        {notice}
+      </p>
+    )}
 
   </div>
 )}

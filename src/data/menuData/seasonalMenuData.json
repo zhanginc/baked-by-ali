@@ -1,11 +1,26 @@
 [
     {
-      "id": 101,
+      "id": 1,
       "category": "cookies",
-      "name": "GINGERBREAD",
-      "description": "a holiday classic! with the perfect blend of 5 different spices and molasses, these adorable iced gingerbread cookies are the perfect way to share joy for the holidays.",
-      "price": "$14/dozen",
+      "name": "HOLIDAY COOKIE BOX",
+      "description": "an assortment crafted to bring all the holiday cheer including chocolate toffee, chocolate peppermint, ginger molasses, sprinkle shortbread bites, lemon thumbprints, gingerbread, and iced sugar cookies.",
+      "image": "/assets/seasonal/holiday-cookie-box.png",
+      "fullBleed": true
+    },
+    {
+      "id": 2,
+      "category": "cookies",
+      "name": "GINGERBREAD BOX",
+      "description": "a timeless holiday favorite baked with rich molasses and a warm blend of spices.",
       "image": "/assets/seasonal/gingerbread.jpg",
+      "fullBleed": true
+    },
+    {
+      "id": 3,
+      "category": "cookies",
+      "name": "SUGAR COOKIE BOX",
+      "description": "soft, buttery sugar cookies hand-decorated with royal icing.",
+      "image": "/assets/seasonal/sugar-cookie.jpg",
       "fullBleed": true
     }
   ]

@@ -18,6 +18,12 @@ const {
   title = "fresh from the oven.",
   subtitle = 'small-batch cookies, cupcakes, and custom baked goods made to order.',
   categories = [
+  {
+      label: 'seasonal',
+      href: '/menu/seasonal',
+      imageSrc: '/assets/seasonal/seasonal-box.png',
+      imageAlt: 'Baked by Ali Seasonal Box',
+    },
     {
       label: 'cookies',
       href: '/menu/cookies',
@@ -29,13 +35,7 @@ const {
       href: '/menu/cupcakes',
       imageSrc: '/assets/menu/cupcake.jpg',
       imageAlt: 'Baked by Ali cupcakes',
-    },
-    {
-      label: 'custom',
-      href: '/menu/custom',
-      imageSrc: '/assets/menu/custom.jpg',
-      imageAlt: 'Baked by Ali custom cake',
-    },
+    }
   ],
 } = Astro.props;
 ---

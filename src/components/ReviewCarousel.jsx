@@ -111,14 +111,12 @@ export default function ReviewCarousel() {
     <section className="w-full py-16 px-6 bg-cream">
       <div className="max-w-6xl mx-auto space-y-8">
         
-        {/* Centered Section Header */}
         <div className="text-center">
           <h2 className="font-serif text-4xl md:text-5xl text-espresso">
             customer reviews.
           </h2>
         </div>
 
-        {/* Deep Pink Container Box (pauses auto-scroll on hover/touch) */}
         <div
           onMouseEnter={() => (isPausedRef.current = true)}
           onMouseLeave={() => {
@@ -128,7 +126,6 @@ export default function ReviewCarousel() {
           onTouchEnd={() => (isPausedRef.current = false)}
           className="w-full bg-[#df768f] rounded-[2rem] p-6 md:p-8 shadow-sm overflow-hidden space-y-6"
         >
-          {/* Embla Viewport */}
           <div className="overflow-hidden py-2 cursor-grab active:cursor-grabbing" ref={emblaRef}>
             <div className="flex -ml-6">
               {reviews.map((rev) => (
@@ -138,7 +135,6 @@ export default function ReviewCarousel() {
                 >
                   <div className="bg-white rounded-[1.5rem] p-8 shadow-sm flex flex-col justify-between min-h-[340px] h-full">
                     <div>
-                      {/* Top Row: Name & Stars */}
                       <div className="flex items-center gap-4 mb-6">
                         <h3 className="font-serif text-lg text-espresso font-medium">{rev.name}</h3>
                         <div className="flex gap-0.5 text-stone-300 text-sm">
@@ -152,7 +148,6 @@ export default function ReviewCarousel() {
                         </div>
                       </div>
 
-                      {/* Review Content */}
                       <div className="space-y-3">
                         <p className="text-stone-600 text-sm md:text-base leading-relaxed">
                           {rev.review}
@@ -165,7 +160,6 @@ export default function ReviewCarousel() {
             </div>
           </div>
 
-          {/* Custom Cream Scrollbar Track & Thumb */}
           {thumbWidth < 100 && (
             <div className="px-2 pt-1">
               <div

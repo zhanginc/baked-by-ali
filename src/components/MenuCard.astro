@@ -17,13 +17,12 @@ const { item } = Astro.props;
 ---
 
 <a
-  href="https://form.jotform.com/230837413324249"
+  href="https://forms.gle/1igywojKw1ypJW8q6"
   target="_blank"
   rel="noopener noreferrer"
   class="flex h-full hover:scale-[1.02] transition-transform duration-200"
 >
   <div class="w-full h-full bg-[#fbf9ec] rounded-3xl p-6 flex flex-col shadow-sm">
-    {/* Inner white box: removes padding when fullBleed is true */}
     <div
       class={`w-full h-64 shrink-0 bg-white rounded-2xl flex items-center justify-center mb-4 overflow-hidden ${
         item.fullBleed ? '' : 'p-4'
@@ -37,7 +36,6 @@ const { item } = Astro.props;
       />
     </div>
 
-    {/* Text details at the bottom */}
     <div class="flex flex-col flex-1">
       <div class="flex justify-between items-baseline gap-3 mb-2">
         <h2 class="text-sm md:text-base font-rethink font-bold tracking-tight text-stone-900">

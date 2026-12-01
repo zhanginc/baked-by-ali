@@ -9,6 +9,10 @@ export default defineConfig({
   vite: {
     plugins: [tailwindcss()],
   },
+  prefetch: {
+    prefetchAll: true,
+    defaultStrategy: 'load' // Options: 'hover', 'tap', 'viewport', 'load'
+  },
 
   integrations: [react()]
 });

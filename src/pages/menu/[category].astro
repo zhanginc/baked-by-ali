@@ -35,11 +35,10 @@ const categories = [
 
 <Layout>
   <Navigation />
-  <main class="min-h-screen bg-[#f7d6de] py-8 px-6">
+  <main class="min-h-screen bg-pink py-8 px-6">
     <Container>
       <h1 class="font-serif text-3xl text-espresso mb-10">Menu.</h1>
 
-      {/* Category pills */}
       <nav
         class="grid grid-cols-2 sm:flex sm:justify-end sm:items-center gap-2.5 sm:gap-4 mb-8 sm:mb-12"
         aria-label="Menu categories"
@@ -66,7 +65,6 @@ const categories = [
         />
       )}
 
-      {/* Menu grid with equal-height MenuCard components */}
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
         {menuItems.length > 0 ? (
           menuItems.map((item) => <MenuCard item={item} />)
