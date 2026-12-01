@@ -4,12 +4,5 @@
     "story": "My name is Ali and I’m the owner and baker of Baked By Ali!",
     "paragraphs": [
       "I started my bakery back in 2020 as an outlet to share my love of baking with my community. Baking has always had a special place in my heart, but what I loved even more than baking was being able to share my creations with the people around me. What started as small orders from friends and family slowly started to grow into something bigger than I could have imagined. Hundreds of orders and thousands of cookies and cupcakes later, my passion has grown exponentially, and I’m still finding new ways to be creative in the kitchen to deliver delicious baked goods for my customers!"
-    ],
-    "collage": [
-      { "url": "/images/about/ali-kitchen.jpg", "alt": "Ali baking in the kitchen" },
-      { "url": "/images/about/stand-mixer.jpg", "alt": "Stand mixer and ingredients" },
-      { "url": "/images/about/fresh-baked.jpg", "alt": "Freshly baked cookies" },
-      { "url": "/images/about/cupcakes.jpg", "alt": "Decorated cupcakes" },
-      { "url": "/images/about/packaging.jpg", "alt": "Boxed orders ready for pickup" }
     ]
   }

@@ -1,4 +1,7 @@
 ---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+
 export interface MenuItem {
   id?: number;
   name: string;
@@ -14,6 +17,19 @@ interface Props {
 }
 
 const { item } = Astro.props;
+
+const images = import.meta.glob<{ default: ImageMetadata }>(
+  '/src/assets/**/*.{jpeg,jpg,png,webp,avif,JPEG,JPG,PNG,WEBP,AVIF}',
+  { eager: true }
+);
+
+const resolvedImage = images[item.image]?.default;
+
+if (!resolvedImage) {
+  throw new Error(
+    `[MenuCard] Image not found: "${item.image}". Ensure it starts with "/src/assets/..."`
+  );
+}
 ---
 
 <a
@@ -28,9 +44,12 @@ const { item } = Astro.props;
         item.fullBleed ? '' : 'p-4'
       }`}
     >
-      <img
-        src={item.image}
+      <Image
+        src={resolvedImage}
         alt={item.name}
+        widths={item.fullBleed ? [360, 720] : [208, 416]}
+        sizes={item.fullBleed ? '(max-width: 768px) 90vw, 360px' : '208px'}
+        quality={80}
         style={!item.fullBleed && item.scale ? `transform: scale(${item.scale})` : undefined}
         class={item.fullBleed ? 'w-full h-full object-cover' : 'w-52 h-52 object-contain'}
       />

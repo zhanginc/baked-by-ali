@@ -1,4 +1,6 @@
 ---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
 import Container from './Container.astro';
 
 interface Props {
@@ -6,7 +8,7 @@ interface Props {
   subtitle: string;
   ctaText: string;
   ctaHref: string;
-  imageSrc: string;
+  imageSrc: ImageMetadata | string;
   imageAlt?: string;
   caption?: string;
   variant?: 'pink' | 'yellow';
@@ -30,6 +32,20 @@ const {
   titleClass = 'text-4xl md:text-5xl',
   subtitleClass = 'text-lg md:text-xl leading-relaxed',
 } = Astro.props;
+
+const images = import.meta.glob<{ default: ImageMetadata }>(
+  '/src/assets/**/*.{jpeg,jpg,png,webp,avif,JPEG,JPG,PNG,WEBP,AVIF}',
+  { eager: true }
+);
+
+const resolvedImage =
+  typeof imageSrc === 'string' ? images[imageSrc]?.default : imageSrc;
+
+if (!resolvedImage) {
+  throw new Error(
+    `[SplitContainer] Image not found: "${imageSrc}". Ensure it starts with "/src/assets/..."`
+  );
+}
 
 const bgClass = variant === 'yellow' ? 'bg-cream' : 'bg-pink';
 const layoutDirection = reverse ? 'md:flex-row-reverse' : 'md:flex-row';
@@ -57,10 +73,15 @@ const heightClass = fullHeight
 
     <div class="flex flex-col items-center w-full max-w-[360px]">
       <div class="w-full aspect-[3/4] rounded-3xl overflow-hidden bg-black/5">
-        <img 
-          src={imageSrc} 
-          alt={imageAlt} 
+        <Image
+          src={resolvedImage}
+          alt={imageAlt}
+          widths={[360, 720]}
+          sizes="(max-width: 768px) 90vw, 360px"
+          quality={80}
           class="w-full h-full object-cover"
+          loading={fullHeight ? 'eager' : 'lazy'}
+          fetchpriority={fullHeight ? 'high' : 'auto'}
         />
       </div>
       {caption && (

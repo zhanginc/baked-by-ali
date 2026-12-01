@@ -4,28 +4,28 @@
       "name": "EARL GREY SALTED CARAMEL",
       "description": "earl grey cake with salted caramel Swiss meringue buttercream, topped with caramel drizzle.",
       "price": "$5",
-      "image": "/assets/cupcakes/earl_grey.png"
+      "image": "/src/assets/cupcakes/earl_grey.png"
     },
     {
       "id": 3,
       "name": "LEMON MERINGUE",
       "description": "lemon cake with tangy lemon curd filling, and a torched meringue topping.",
       "price": "$5",
-      "image": "/assets/cupcakes/lemon_meringue.png"
+      "image": "/src/assets/cupcakes/lemon_meringue.png"
     },
     {
       "id": 4,
       "name": "CARROT CAKE",
       "description": "carrot cake with cream cheese frosting spiced with cinnamon.",
       "price": "$5",
-      "image": "/assets/cupcakes/carrot_cake.png"
+      "image": "/src/assets/cupcakes/carrot_cake.png"
     },
     {
       "id": 5,
       "name": "CHOCOLATE RASPBERRY",
       "description": "chocolate cake with raspberry Swiss meringue buttercream.",
       "price": "$5",
-      "image": "/assets/cupcakes/chocolate_raspberry.png"
+      "image": "/src/assets/cupcakes/chocolate_raspberry.png"
     },
     {
       "id": 6,
@@ -33,6 +33,6 @@
       "description": "matcha cake with strawberry Swiss meringue buttercream.",
       "price": "$5",
       "category": "cookies",
-      "image": "/assets/cupcakes/matcha_cupcake.png"
+      "image": "/src/assets/cupcakes/matcha_cupcake.png"
     }
   ]

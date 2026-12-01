@@ -3,15 +3,13 @@
       "id": 1,
       "name": "Hailey",
       "review": "Nothing beats Baked By Ali!! Not only does Ali make the most flavourful, fresh cookies with quality ingredients, she also creates a lovely experience. Her kind, compassionate, and driven energy is felt, and reflects in her baking. I cant think of anyone else as hard working as this baker! Victoria is blessed to have this gem around!!",
-      "rating": 5,
-      "avatar": "/assets/astro.svg"
+      "rating": 5
     },
     {
       "id": 2,
       "name": "Wesley",
       "review": "I was able to grab 3 cookies from Ali at her first pop up! Cookies were 10/10. I even saved one to eat later on in the week, 3 days later it was still tasting fresh! Run! Don’t walk to order from her.",
-      "rating": 5,
-      "avatar": "/assets/astro.svg"
+      "rating": 5
     },
     {
       "id": 3,

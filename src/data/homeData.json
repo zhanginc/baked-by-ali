@@ -1,12 +1,6 @@
 {
     "hero": {
       "title": "Baked by Ali.",
-      "subtitle": "powered by butter and holiday cheer",
-      "orbitingImages": [
-        { "id": 1, "url": "/assets/astro.svg", "alt": "Pastry 1" },
-        { "id": 2, "url": "/assets/astro.svg", "alt": "Pastry 2" },
-        { "id": 3, "url": "/assets/astro.svg", "alt": "Pastry 3" },
-        { "id": 4, "url": "/assets/astro.svg", "alt": "Pastry 4" }
-      ]
+      "subtitle": "powered by butter and holiday cheer."
     }
   }
