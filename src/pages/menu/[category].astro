@@ -40,14 +40,14 @@ const categories = [
       <h1 class="font-serif text-3xl text-espresso mb-10">Menu.</h1>
 
       <nav
-        class="grid grid-cols-2 sm:flex sm:justify-end sm:items-center gap-2.5 sm:gap-4 mb-8 sm:mb-12"
+        class="grid grid-cols-2 sm:flex sm:justify-center sm:items-center gap-2.5 sm:gap-4 mb-8 sm:mb-12"
         aria-label="Menu categories"
       >
         {categories.map(({ slug, label }) => (
           <a
             href={`/menu/${slug}`}
             aria-current={currentCategory === slug ? 'page' : undefined}
-            class={`sm:w-44 text-center py-2.5 sm:py-3 rounded-2xl text-sm font-medium tracking-wide transition-all ${
+            class={`sm:w-35 text-center py-2.5 sm:py-3 rounded-xl text-sm font-medium tracking-wide transition-all ${
               currentCategory === slug
                 ? 'bg-rose-btn text-white shadow-sm'
                 : 'bg-transparent text-stone-800 border border-[#DE7A9E] hover:bg-[#FDF2F5]'

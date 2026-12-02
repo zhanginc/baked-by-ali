@@ -2,7 +2,7 @@
     {
       "id": 1,
       "name": "EARL GREY SALTED CARAMEL",
-      "description": "earl grey cake with salted caramel Swiss meringue buttercream, topped with caramel drizzle.",
+      "description": "earl grey cake with salted caramel swiss meringue buttercream, topped with caramel drizzle.",
       "price": "$5",
       "image": "/src/assets/cupcakes/earl_grey.png"
     },
@@ -23,14 +23,14 @@
     {
       "id": 5,
       "name": "CHOCOLATE RASPBERRY",
-      "description": "chocolate cake with raspberry Swiss meringue buttercream.",
+      "description": "chocolate cake with raspberry swiss meringue buttercream.",
       "price": "$5",
       "image": "/src/assets/cupcakes/chocolate_raspberry.png"
     },
     {
       "id": 6,
       "name": "STRAWBERRY MATCHA",
-      "description": "matcha cake with strawberry Swiss meringue buttercream.",
+      "description": "matcha cake with strawberry swiss meringue buttercream.",
       "price": "$5",
       "category": "cookies",
       "image": "/src/assets/cupcakes/matcha_cupcake.png"
